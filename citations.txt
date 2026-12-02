@@ -1,0 +1,143 @@
+=== CITATIONS ===
+Keep this file in your capstone folder. Add to it as you go.
+If you borrowed it, cite it. If AI made it, cite it. Not sure? Cite it.
+
+AI-ASSISTED CODE
+----------------
+Tool:
+Prompt:
+Used in:
+Changes:
+
+AI-GENERATED MEDIA
+------------------
+File: media/my-song
+Tool: Suno AI
+Prompt: Pop folk music in punjabi language
+
+AI-GENERATED MEDIA
+------------------
+File: media/my-video
+Tool: Gemini AI
+Prompt: Make a 10 second video portraying hobbies like 
+pokemon cards, currencies and baking.
+
+AI-GENERATED MEDIA
+------------------
+File: phishing poster
+Tool: gemini
+Prompt: make a spam email alert poster
+
+MEDIA SOURCES
+-------------
+What it is: currency
+  File: images/gallery-1
+  Source: Google
+
+MEDIA SOURCES
+-------------
+What it is: currency
+  File: images/gallery-2
+  Source: Google
+
+MEDIA SOURCES
+-------------
+What it is: currency
+  File: images/gallery-3
+  Source: Google
+
+MEDIA SOURCES
+-------------
+What it is: currency
+  File: images/gallery-4
+  Source: Google
+
+MEDIA SOURCES
+-------------
+What it is: baking
+  File: images/gallery-5
+  Source: Google
+
+MEDIA SOURCES
+-------------
+What it is: baking
+  File: images/gallery-6
+  Source: Google
+
+MEDIA SOURCES
+-------------
+What it is: page cover
+  File: images/multimedia-hero
+  Source: Google
+
+MEDIA SOURCES
+-------------
+What it is: album cover
+  File: images/song-cover
+  Source: screenshot of album cover via SUNO AI
+
+MEDIA SOURCES
+-------------
+What it is: poster
+  File: images/video-poster
+  Source: still from video in files
+
+MEDIA SOURCES
+-------------
+What it is:
+  File:images/about-hero.webp
+  Source: Google
+
+MEDIA SOURCES
+-------------
+What it is:
+  File: Headshot.avif
+  Source: Google
+
+MEDIA SOURCES
+-------------
+What it is: contact me picture
+  File:images/contact-hero.jpg
+  Source: Google
+
+MEDIA SOURCES
+-------------
+What it is:
+  File: images/hero-1.webp
+  Source: wikipedia
+  License: downloaded from web
+
+MEDIA SOURCES
+-------------
+  File: images/feature-design.jpg
+  Source: google gemini
+  License: downloaded from web
+
+MEDIA SOURCES
+-------------
+  File: images/feature-song.jpg
+  Source: google gemini
+  License: downloaded from web
+
+MEDIA SOURCES
+-------------
+  File: images/hero-2.webp
+  Source: wikipedia
+  License: downloaded from web
+
+MEDIA SOURCES
+-------------
+  File: images/hero-3.webp
+  Source: wikipedia
+  License: downloaded from web
+
+Font
+  Name:
+  Source:   Google Fonts
+  URL:
+  License:  SIL Open Font License
+
+Icon set
+  Source:   Phosphor Icons
+  URL:      https://phosphoricons.com
+  License:  MIT
